@@ -1,0 +1,2 @@
+FarmWalk/Assets/StreamingAssets/campus.ply filter=lfs diff=lfs merge=lfs -text
+FarmWalk/Assets/StreamingAssets/BlenderMaps/campus-blender.bin filter=lfs diff=lfs merge=lfs -text

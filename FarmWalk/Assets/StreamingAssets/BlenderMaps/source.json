@@ -1,0 +1,142 @@
+{
+  "source": "农林实训基地_柳树碎叶清理_中央裁切.blend",
+  "source_objects": [
+    "垂柳 · 主干与垂枝",
+    "垂柳 · 主干与垂枝.001",
+    "垂柳 · 主干与垂枝.002",
+    "垂柳 · 叶片",
+    "垂柳 · 叶片.001",
+    "垂柳 · 叶片.002",
+    "基地实景 · 地表、植被与温室",
+    "池塘水面 · 估算补面",
+    "道路与草地 · 局部补面"
+  ],
+  "batches": [
+    {
+      "object": "垂柳 · 主干与垂枝",
+      "material": "树鸭儿 · M_Bark",
+      "texture": "",
+      "vertices": 86062,
+      "triangles": 167020
+    },
+    {
+      "object": "垂柳 · 主干与垂枝.001",
+      "material": "步道侧 · 单干垂柳 · 主干与垂枝",
+      "texture": "",
+      "vertices": 46526,
+      "triangles": 90300
+    },
+    {
+      "object": "垂柳 · 主干与垂枝.002",
+      "material": "临水侧 · 双干垂柳 · 主干与垂枝",
+      "texture": "",
+      "vertices": 46683,
+      "triangles": 90610
+    },
+    {
+      "object": "垂柳 · 叶片",
+      "material": "树鸭儿 · M_Leaf",
+      "texture": "",
+      "vertices": 385728,
+      "triangles": 330624
+    },
+    {
+      "object": "垂柳 · 叶片.001",
+      "material": "步道侧 · 单干垂柳 · 柳叶",
+      "texture": "",
+      "vertices": 221963,
+      "triangles": 190254
+    },
+    {
+      "object": "垂柳 · 叶片.002",
+      "material": "临水侧 · 双干垂柳 · 柳叶",
+      "texture": "",
+      "vertices": 233863,
+      "triangles": 200454
+    },
+    {
+      "object": "基地实景 · 地表、植被与温室",
+      "material": "未投影区域 · 实拍顶点色",
+      "texture": "",
+      "vertices": 51582,
+      "triangles": 59209
+    },
+    {
+      "object": "基地实景 · 地表、植被与温室",
+      "material": "实拍图集 01",
+      "texture": "surface-00.jpg",
+      "vertices": 84341,
+      "triangles": 70977
+    },
+    {
+      "object": "基地实景 · 地表、植被与温室",
+      "material": "实拍图集 02",
+      "texture": "surface-01.jpg",
+      "vertices": 46763,
+      "triangles": 41675
+    },
+    {
+      "object": "基地实景 · 地表、植被与温室",
+      "material": "实拍图集 03",
+      "texture": "surface-02.jpg",
+      "vertices": 42038,
+      "triangles": 33566
+    },
+    {
+      "object": "基地实景 · 地表、植被与温室",
+      "material": "实拍图集 04",
+      "texture": "surface-03.jpg",
+      "vertices": 171197,
+      "triangles": 159590
+    },
+    {
+      "object": "基地实景 · 地表、植被与温室",
+      "material": "实拍图集 05",
+      "texture": "surface-04.jpg",
+      "vertices": 96178,
+      "triangles": 87476
+    },
+    {
+      "object": "基地实景 · 地表、植被与温室",
+      "material": "实拍图集 06",
+      "texture": "surface-05.jpg",
+      "vertices": 9178,
+      "triangles": 7377
+    },
+    {
+      "object": "基地实景 · 地表、植被与温室",
+      "material": "道路与草地 · 正射照片融合",
+      "texture": "surface-06.jpg",
+      "vertices": 6245,
+      "triangles": 7276
+    },
+    {
+      "object": "道路与草地 · 局部补面",
+      "material": "道路与草地 · 正射照片融合",
+      "texture": "surface-06.jpg",
+      "vertices": 14607,
+      "triangles": 25375
+    }
+  ],
+  "textures": {
+    "实拍图集 01": "surface-00.jpg",
+    "实拍图集 02": "surface-01.jpg",
+    "实拍图集 03": "surface-02.jpg",
+    "实拍图集 04": "surface-03.jpg",
+    "实拍图集 05": "surface-04.jpg",
+    "实拍图集 06": "surface-05.jpg",
+    "道路与草地 · 正射照片融合": "surface-06.jpg",
+    "池水 · 实拍低频色": "surface-07.png"
+  },
+  "ground_texture": "surface-06.jpg",
+  "water": {
+    "name": "池塘水面 · 估算补面",
+    "texture": "surface-07.png",
+    "color": [
+      0.384313702583313,
+      0.3686274290084839,
+      0.21176469326019287
+    ]
+  },
+  "removed_bridge_faces": 18991
+}
